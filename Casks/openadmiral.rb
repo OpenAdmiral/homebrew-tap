@@ -1,6 +1,6 @@
 cask "openadmiral" do
-  version "0.1.14"
-  sha256 "3354cd329734dd2140829f0c1c8e07a5f7958c46d743a980ba4c2c50290f2323"
+  version "0.1.15"
+  sha256 "5cc03ec0732764e02f363ebe9203766f3a6471df0043f7b79703981b2415ec8d"
 
   url "https://openadmiral.com/downloads/#{version}/OpenAdmiral_#{version}_universal.dmg"
   name "OpenAdmiral"
